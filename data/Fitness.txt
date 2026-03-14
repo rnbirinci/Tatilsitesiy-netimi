@@ -1,0 +1,2 @@
+2,Kullandırıldı
+1,Kullandırılmadı
